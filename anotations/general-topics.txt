@@ -1,0 +1,45 @@
+### O que é Prompt Engineering?
+
+É a descoberta de comandos que produzam de forma confiavel, resultados uteis ou desejados.
+
+Fonte: Seção 1: Introduction - 2. What is Prompt Engineering
+-- As respostas se baseiam no que eu entendi sobre o termo.
+
+### O que é um Prompt?
+
+É uma sequencia de palavras utilizada para dar comando a uma função.
+
+-- As respostas se baseiam no que eu entendi sobre o termo.
+
+### O que são tokens?
+
+Tokens são sequencias de caracteres usados para calcular a resposta desejada no prompt feito.
+
+É possivel saber quanto você está gastando de TOKENS por palavras acessando esse site:
+- https://developers.openai.com/api/docs/tokenizer
+
+Fonte: Seção 3: How Does AI Work? - 16. What are Tokens?
+-- As respostas se baseiam no que eu entendi sobre o termo.
+
+### O que são Modelos de IA?
+
+Os modelos de IAs são diferentes tipo de IA com as suas principais funções.
+Alguns mais complexos, outros mais inteligentes e outros mais sensivel.
+
+No ChatGPT, eles possuem 4 modelos de IAs com suas principais responsabilidades.
+- Astra: A principal, focada em raciocinio e codificação complexa, tem o maior custo entre os modelos.
+- Sol: Para equilibrar a inteligencia e custo, ele é utilizado para trabalho diario focado na programação ate a execucação de agentes em grande escala.
+- Terra: Modelo rapido e eficiente para raciciocio visual, uso preciso do computador e escrita clara e natural.
+- Luna: Focada para cargas de trabalho de alto volume e com restrições de custo.
+
+Fonte: https://developers.openai.com/api/docs/models
+-- As respostas se baseiam no que eu entendi sobre o termo.
+
+### O que são "AI Hallucinations"?
+
+São casos de alucinações que a IA possui quando ela passa a "presumir algo".
+
+** Para evitar, passe a dar contexto no assunto em formato de PDF, imagens, texto ou qualquer outra.
+
+Fonte: Seção 3: How Does AI Work? - 17. AI Hallucinations
+

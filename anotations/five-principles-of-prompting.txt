@@ -1,0 +1,83 @@
+## Five Principles of Prompting 
+
+### Introduction
+Antes de falar sobre os 5 principios, não podemos nos esquecer do NATIVE PROMPT, que é denominado como o prompt básico e normal para utilizar em uma IA.
+
+Normalmente, o NATIVE PROMPT é algo simples como "Crie um nome para um novo time de futebol. O nome deverá ser algo versatil e ao mesmo tempo fascinante."
+
+Mesmo pedindo apenas o nome, ele dará mais informações do que o pedido, causando uma certa alucinação e perda de contexto.
+
+O NATIVE PROMPT é o 0# entre os principios de prompting.
+
+### Give Direction
+
+É quando o usuário precisa dizer por qual direção ele quer seguir, com isso, ele precisa descrever uma persona OU detalhar um desejo de estilo.
+
+Ex.: "Crie um nome para um novo time de futebol. O nome deverá ser algo versatil e ao mesmo tempo fascinante. 
+
+O nome do time deve conter informações baseando-se em pontos cartesianos."
+
+### Specify Format
+
+O ato de definir as regras a serem seguidas e os requirimentos de respostas
+
+Ex.: "Crie um nome para um novo time de futebol. O nome deverá ser algo versatil e ao mesmo tempo fascinante. 
+
+O nome do time deve conter informações baseando-se em pontos cartesianos.
+
+Ao responder a ideia de nomes, diga apenas os nomes escolhidos."
+
+### Provide Examples
+
+O ato de inserir diversos casos de cases da task. 
+
+Ex.: "Crie um nome para um novo time de futebol. O nome deverá ser algo versatil e ao mesmo tempo fascinante.
+
+O nome do time deve conter informações baseando-se em pontos cartesianos.
+
+Ao responder a ideia de nomes, diga apenas os nomes escolhidos.
+
+Alguns nomes de time que existem com nome que fazem alusão ao plano cartesiano: Axis FC, Origin FC, Quadrant FC e Clube de Regatas X "
+
+### Evaluate Quality
+
+É nesse momento que voce identica erros e taxa de respostas, testando a performance da resposta podendo ser ainda mais detalhado e especifico.
+
+Ex.: "Crie um nome para um novo time de futebol. O nome deverá ser algo versatil e ao mesmo tempo fascinante.
+
+O nome do time deve conter informações baseando-se em pontos cartesianos.
+
+Ao responder a ideia de nomes, diga apenas os nomes escolhidos.
+
+Alguns nomes de time que existem com nome que fazem alusão ao plano cartesiano: Axis FC, Origin FC, Quadrant FC e Clube de Regatas X
+
+Evite que os nomes façam alusões ao mesmo time, mas em diferentes idiomas, foque em apenas um.
+"
+
+### Divide Labor
+
+A ultima etapa envolve voce definir os passos que ele deve seguir sem que caia em uma alucinação. 
+
+Ex.: "Crie um nome para um novo time de futebol. O nome deverá ser algo versatil e ao mesmo tempo fascinante.
+
+O nome do time deve conter informações baseando-se em pontos cartesianos.
+
+Ao responder a ideia de nomes, diga apenas os nomes escolhidos.
+
+Alguns nomes de time que existem com nome que fazem alusão ao plano cartesiano: Axis FC, Origin FC, Quadrant FC e Clube de Regatas X
+
+Evite que os nomes façam alusões ao mesmo time, mas em diferentes idiomas, foque em apenas um.
+
+- Siga o passo a passo:
+- Aprenda sobre Plano Cartesiano
+- Pense em nomes originais 
+- Leia possíveis exemplos
+- Foque na simplicidade
+- Escale os nomes de 1-5 
+- Responda com tabela de resultados"
+
+Link: https://www.udemy.com/course/prompt-engineering-for-ai/learn/lecture/37093432#overview
+
+Se baseando no curso que estou assistindo, o assunto sobre "Five Principles of Prompting" está na segunda seção.
+
+As respostas para todos esses prompts podem ser encontradas no arquivo "exercises-about-five-principles-of-prompting.pdf"
